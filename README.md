@@ -1,4 +1,4 @@
-Live deployed link : transactionmanagementgui.vercel.app
+
 
 
 # 🏦 Transaction Management GUI
